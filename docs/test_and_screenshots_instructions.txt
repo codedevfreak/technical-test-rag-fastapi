@@ -1,0 +1,7 @@
+1. Run server: uvicorn main:app
+2. Open http://127.0.0.1:8000/docs
+3. Test endpoints:
+   - GET /health
+   - POST /ingest
+   - POST /query
+4. Screenshot using Windows Snipping Tool.

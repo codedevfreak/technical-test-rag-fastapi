@@ -1,0 +1,5 @@
+Flow for Ingest:
+User -> /ingest -> embed_text -> upsert -> OK
+
+Flow for Query:
+User -> /query -> embed_text -> search -> generate_answer -> OK

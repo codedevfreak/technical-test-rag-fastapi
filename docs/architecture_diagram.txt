@@ -1,0 +1,3 @@
+Architecture Diagram
+
+Client --> FastAPI --> Workflow Engine --> Vector Store
